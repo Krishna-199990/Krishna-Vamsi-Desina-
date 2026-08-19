@@ -1,2 +1,0 @@
-# Krishna-Vamsi-Desina-
-Researcher
